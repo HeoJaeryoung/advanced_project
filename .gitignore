@@ -252,7 +252,6 @@ data/
 *.xls
 *.docx
 *.hwpx
-*.pdf
 
 ################################
 # Google Drive pointer files
@@ -267,3 +266,4 @@ data/
 *.log
 *.tmp
 >>>>>>> ef6860f (Add project files)
+!Report.pdf
